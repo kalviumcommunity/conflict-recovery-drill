@@ -7,5 +7,7 @@ function checkout(items) {
     total = total * 1.05;
     // Fix rounding issue
     return Math.round(total * 100) / 100;
+    git add checkout.js
 }
+
 module.exports = checkout;
