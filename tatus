@@ -1,0 +1,14 @@
+* [33mba3ac47[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m first commit
+* [33m0d42bc3[m docs: add recovery reports and validation test
+*   [33m1c47c61[m feat: integrate tax calculation logic into stable release
+[32m|[m[33m\[m  
+[32m|[m * [33m3f1514d[m feat: implement 5% tax calculation
+* [33m|[m   [33m6f3eb9b[m feat: integrate global discount logic with rounding fix
+[34m|[m[35m\[m [33m\[m  
+[34m|[m * [33m|[m [33mfea73ef[m feat: implement 10% global discount
+[34m|[m [33m|[m[33m/[m  
+* [33m|[m [33m0fbf8d4[m chore: prepare for production
+* [33m|[m [33mfb7f6b5[m fix: resolve floating point rounding error
+[33m|[m[33m/[m  
+* [33m677ef5b[m feat: initial checkout and inventory system
+* [33me74e7da[m first commit
