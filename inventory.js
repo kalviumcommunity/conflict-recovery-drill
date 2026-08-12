@@ -4,3 +4,4 @@ const inventory = {
     "orange": 0.8
 };
 module.exports = inventory;
+///////////////////////
