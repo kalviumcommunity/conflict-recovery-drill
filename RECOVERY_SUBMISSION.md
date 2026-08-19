@@ -24,4 +24,4 @@ The correct resolution is a combination: calculate the item sum once, apply the 
 
 ## Video Talking Points
 
-In the recording, I will show the commit graph and point out the diverged discount and tax commits, the rounding fix, and the integration commits. I will then show the creation of `recovery/main-fix`, the resolved `checkout.js`, and the passing `node test.js` command. I will explain that short-lived branches synced with `main` regularly, together with protected `main` and required validation before merging, would have prevented this failure.
+In the recording, I will show the commit graph and point out the diverged discount and tax commits, the rounding fix, and the integration commits. I will then show the creation of `recovery/main-fix`, the resolved `checkout.js`, and the passing `node test.js` command. I will explain that short-lived branches synced with `main` regularly, together with protected `main` and required validation before merging, would have prevented this failure. 
