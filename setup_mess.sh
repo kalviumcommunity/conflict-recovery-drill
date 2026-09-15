@@ -74,29 +74,23 @@ git commit -m "fix: resolve floating point rounding error"
 git checkout feature/discounts
 git merge bugfix/rounding -m "merge fix into discounts"
 
-# 6. Another "Dirty Merge" (with manual conflict mess)
-git merge feature/tax-v2 -m "trying to merge tax" || true
-# Leave conflict markers in the file but commit it anyway (BAD PRACTICE)
+# 6. Resolve the tax/discount overlap before committing.
+git merge feature/tax-v2 -m "merge: combine discount and tax checkout logic with final rounding" || true
 cat <<EOF > checkout.js
 function checkout(items) {
-<<<<<<< HEAD
-    console.log("Starting checkout with discounts...");
+    console.log("Starting checkout with discounts and tax...");
     let total = items.reduce((sum, item) => sum + item.price, 0);
-    // Apply 10% discount
+    // Apply 10% discount before tax
     total = total * 0.9;
-=======
-    console.log("Starting checkout with tax...");
-    let total = items.reduce((sum, item) => sum + item.price, 0);
-    // Apply 5% tax
+    // Apply 5% tax after discount
     total = total * 1.05;
->>>>>>> feature/tax-v2
-    // Fix rounding issue
+    // Round only the final amount
     return Math.round(total * 100) / 100;
 }
 module.exports = checkout;
 EOF
 git add checkout.js
-git commit -m "fix conflicts partially - WIP"
+git commit -m "merge: combine discount and tax checkout logic with final rounding"
 
 # 7. Duplicate Commits on Main
 git checkout main
